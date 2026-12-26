@@ -22,14 +22,14 @@
 
 buildPythonPackage rec {
   pname = "google-genai";
-  version = "2.33.0";
+  version = "2.34.0";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "googleapis";
     repo = "python-genai";
     tag = "v${version}";
-    hash = "sha256-tu/RwGkneYEgXpcpC96YNKLRBadxhYh3dHvPNW4YEtM=";
+    hash = "sha256-ePS5KghFhmL06YBTIrQCJaB22IPEU5KgILJ27fQXeew=";
   };
 
   build-system = [
